@@ -1810,8 +1810,8 @@ if(/(^|\.)makemyhut\.com$/.test(location.hostname)&&!window.gtag){var _g=documen
   <a class="cue" href="#approach" aria-label="Scroll to explore"><span>Explore</span><i></i></a>
 </header>
 
-<section class="band wrap ap" id="approach" style="padding-top:0;">
-  <div class="apx" style="position:relative;width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);min-height:100vh;overflow:hidden;">
+<section class="band ap" id="approach" style="padding-top:0;max-width:none;padding-inline:0;width:100%;">
+  <div class="apx" style="position:relative;width:100%;min-height:100vh;overflow:hidden;">
     <figure class="wideimg unveil" style="position:absolute;inset:0;width:100%!important;height:100%!important;min-height:100vh;margin:0!important;border-radius:0!important;">
       <video src="/Architectural_transformation_ani%E2%80%A6_e58d7c02.mp4" poster="/img/u/th-forest.w2400.webp" autoplay muted loop playsinline preload="auto" aria-label="Architectural transformation animation" style="display:block;width:100%;height:100%;object-fit:cover;"></video>
       <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,12,.58) 0%,rgba(15,15,12,.18) 50%,rgba(15,15,12,.45) 100%);pointer-events:none;"></div>
@@ -1820,7 +1820,7 @@ if(/(^|\.)makemyhut\.com$/.test(location.hostname)&&!window.gtag){var _g=documen
       <h2 class="h2 up" style="color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35);">Let the land draw it.</h2>
       <p class="sub up" style="color:rgba(255,255,255,.92);text-shadow:0 1px 16px rgba(0,0,0,.35);margin-inline:auto;">The slope, the sun and the old trees decide the form. Everything else is found within 30 km.</p>
     </div>
-    <div class="say" aria-label="What MakeMyHut does" style="z-index:2;"><div class="say-card">
+    <div class="say" aria-label="What MakeMyHut does" style="z-index:2;right:max(3vw,24px)!important;left:auto!important;"><div class="say-card">
       <p class="say-v"><span>Vision</span>Natural buildings as the first choice in the hills.</p>
       <ol class="say-s">
         <li><i>1</i><b>Design</b><small>Architecture, structure, interiors and landscape.</small></li>
@@ -4688,7 +4688,7 @@ const POS={cabins:'50% 50%',treehouses:'40% 50%',aframes:'50% 60%',mud:'60% 50%'
 const HL={cabins:'Light on the land.',treehouses:'Live among the trees.',aframes:'Snow, stars and glass.',mud:'Cool in summer. Warm in winter.',stone:'Laid the way the hills build.',offgrid:'Your own water. Your own power.',farmhouses:'Room for everyone.',bnb:'Hosting, done warmly.'};
 /* ---- content layer: built-in data, overridden by the Google Sheet (window.SITE, injected by the Cloudflare worker) ---- */
 const PATHS=!!window.SITE_PATHS;function CL(k){return PATHS?'/'+k+'/':'#'+k}
-function IM(x){x=String(x||'').trim();const d=x.match(/(?:\/d\/|id=|^)([A-Za-z0-9_-]{25,})(?:[\/?&].*)?$/);if(/^https?:/.test(x)&&!/drive\.google|docs\.google/.test(x))return x;if(d)return (window.SITE_IMG||'https://lh3.googleusercontent.com/d/')+d[1]+(window.SITE_IMG?'':'=w2400-rw');return 'img/'+x+'.w2400.webp'}
+function IM(x){x=String(x||'').trim();const d=x.match(/(?:\/d\/|id=|^)([A-Za-z0-9_-]{25,})(?:[\/?&].*)?$/);if(/^https?:/.test(x)&&!/drive\.google|docs\.google/.test(x))return x;if(d)return (window.SITE_IMG||'https://lh3.googleusercontent.com/d/')+d[1]+(window.SITE_IMG?'':'=w2400-rw');return 'https://makemyhut.com/img/'+x+'.w2400.webp'}
 const PX='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 function SRC(x,sz,lz){const u=IM(x),p=lz?`src="${PX}" data-`:'',q=lz?'data-':'';if(!/\.w2400\.webp$/.test(u))return `${p}src="${u}"`;const b=u.slice(0,-11);return `${p}src="${u}" ${q}srcset="${b}.w480.webp?v=2 480w, ${b}.w800.webp?v=2 800w, ${b}.w1200.webp 1200w, ${b}.w1600.webp?v=2 1600w, ${u} 2400w" sizes="${sz||'(max-width:760px) 66vw, 50vw'}" decoding="async"`}
 /* category pages: load a picture only when it is about to be seen, plus the next two beside it */
